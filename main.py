@@ -1,1 +1,1 @@
-print("good bye world")
+print("good bye woman")
